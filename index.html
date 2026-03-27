@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
+    <title>Snake</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%231f2937'/%3E%3Cpath d='M22 52c0-13 12-23 24-23 13 0 22 7 22 17 0 5-2 9-6 12-5 4-10 6-10 11v7h-9v-8c0-8 4-12 9-15 3-2 4-4 4-8 0-5-5-9-10-9-6 0-11 5-11 12H22Z' fill='%23a3e635'/%3E%3Ccircle cx='60' cy='36' r='5' fill='%23a3e635'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="card">
+        <header class="header">
+          <div>
+            <p class="eyebrow">Classic mobile snake</p>
+            <h1>Snake</h1>
+            <p class="subhead">Play with on-screen arrows, keyboard, or swipe gestures.</p>
+          </div>
+          <div class="actions">
+            <button id="toggle" class="btn ghost" aria-label="Pause or resume the game">Pause</button>
+            <button id="restart" class="btn primary" aria-label="Restart the game">Restart</button>
+          </div>
+        </header>
+
+        <div class="hud">
+          <div class="stat">
+            <span class="label">Score</span>
+            <span id="score" class="value">0</span>
+          </div>
+          <div class="stat">
+            <span class="label">Best</span>
+            <span id="best" class="value">0</span>
+          </div>
+          <div class="stat">
+            <span class="label">Speed</span>
+            <span id="speed" class="value">Normal</span>
+          </div>
+        </div>
+
+        <div class="board-wrap">
+          <canvas id="board" role="img" aria-label="Snake game board"></canvas>
+          <div id="message" class="message">Tap an arrow or use your keyboard to start.</div>
+        </div>
+
+        <div class="touch-controls" aria-label="Touch controls">
+          <div class="row single">
+            <button class="pad" data-dir="up" aria-label="Move up">↑</button>
+          </div>
+          <div class="row triple">
+            <button class="pad" data-dir="left" aria-label="Move left">←</button>
+            <button class="pad" data-dir="down" aria-label="Move down">↓</button>
+            <button class="pad" data-dir="right" aria-label="Move right">→</button>
+          </div>
+        </div>
+
+        <footer class="footer">
+          <p class="hint">Swipe on the board for quick moves. Game is mobile-friendly and deployable on Vercel as a static site.</p>
+        </footer>
+      </section>
+    </main>
+    <script src="./script.js" defer></script>
+  </body>
+</html>
