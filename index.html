@@ -14,13 +14,38 @@
           <div>
             <p class="eyebrow">Classic mobile snake</p>
             <h1>Snake</h1>
-            <p class="subhead">Play with on-screen arrows, keyboard, or swipe gestures.</p>
+            <p class="subhead">Play solo or host a co-op room on your local hotspot.</p>
           </div>
           <div class="actions">
             <button id="toggle" class="btn ghost" aria-label="Pause or resume the game">Pause</button>
             <button id="restart" class="btn primary" aria-label="Restart the game">Restart</button>
           </div>
         </header>
+
+        <section class="lobby" aria-label="Co-op lobby">
+          <div class="lobby-grid">
+            <div class="field">
+              <label for="room">Room code</label>
+              <div class="field-inline">
+                <input id="room" name="room" maxlength="20" placeholder="e.g. snake-1" />
+                <button id="room-random" class="btn ghost small" aria-label="Generate room code">Random</button>
+              </div>
+            </div>
+            <div class="field">
+              <label for="server">Server (host:port)</label>
+              <input id="server" name="server" placeholder="192.168.43.1:3000" />
+            </div>
+            <div class="field status">
+              <label for="lobby-status">Status</label>
+              <span id="lobby-status" class="value">Solo mode</span>
+            </div>
+          </div>
+          <div class="lobby-actions">
+            <button id="host-room" class="btn secondary" aria-label="Host a co-op lobby">Host room</button>
+            <button id="join-room" class="btn secondary" aria-label="Join a co-op lobby">Join room</button>
+            <button id="leave-room" class="btn ghost" aria-label="Leave lobby">Leave</button>
+          </div>
+        </section>
 
         <div class="hud">
           <div class="stat">
@@ -34,6 +59,10 @@
           <div class="stat">
             <span class="label">Speed</span>
             <span id="speed" class="value">Normal</span>
+          </div>
+          <div class="stat">
+            <span class="label">Mode</span>
+            <span id="mode" class="value">Solo</span>
           </div>
         </div>
 
