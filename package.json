@@ -1,0 +1,25 @@
+{
+  "name": "snake-game",
+  "version": "1.0.0",
+  "description": "A lightweight, classic Snake game built with HTML, CSS, and JavaScript. Includes mobile touch controls (on-screen arrows and swipe gestures) and is ready to deploy as a static site on Vercel.",
+  "main": "script.js",
+  "scripts": {
+    "start": "HOST=0.0.0.0 PORT=3000 node server.js",
+    "dev": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NamiNaone99/Snake-game.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/NamiNaone99/Snake-game/issues"
+  },
+  "homepage": "https://github.com/NamiNaone99/Snake-game#readme",
+  "dependencies": {
+    "ws": "^8.20.0"
+  }
+}
